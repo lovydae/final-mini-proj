@@ -1,0 +1,77 @@
+//Students
+
+###
+POST http://127.0.0.1:8000/api/student/save
+Content-Type: application/json
+
+{
+    "student_name": "Joy",
+    "student_course": "BSIT",
+    "year_level": "4",
+    "contact_number": "2020221",
+    "status": "Active"
+}
+
+
+###
+GET http://127.0.0.1:8000/api/student/get
+
+###
+PUT http://127.0.0.1:8000/api/student/update
+Content-Type: application/json
+
+{
+    "id": "",
+    "student_course": "",
+    "year_level": "",
+    "contact_number": "",
+    "status": "Active"
+}
+
+###
+delete http://127.0.0.1:8000/api/student/delete/4
+
+//Admin
+
+###
+POST http://127.0.0.1:8000/api/admin/save
+Content-Type: application/json
+
+{
+    "user_name": "Gisele Pilar",
+    "user_pass": "gisele123"
+}
+
+
+###
+GET http://127.0.0.1:8000/api/admin/get
+
+
+//Attendances
+
+###
+POST http://127.0.0.1:8000/api/attendances/save
+Content-Type: application/json
+
+{
+     "student_number": "1",
+     "attendance_date": "2026-02-07",
+     "status": "Present",
+     "remarks":"Okay"
+}
+
+
+###
+GET http://127.0.0.1:8000/api/attendances/get
+
+###
+PUT http://127.0.0.1:8000/api/attendnaces/update
+Content-Type: application/json
+
+{
+    "subject_name": "Math",
+    "teacher_name": "Gisele"
+}
+
+###
+delete http://127.0.0.1:8000/api/attendances/delete/1
